@@ -253,7 +253,7 @@
     {
       "name": "LISK_SEPOLIA",
       "identifier": "lisk-sepolia",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "MAINNET",
