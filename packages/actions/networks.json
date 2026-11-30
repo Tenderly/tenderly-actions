@@ -8,7 +8,7 @@
     {
       "name": "ALPEN",
       "identifier": "alpen",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "ALPEN_TESTNET",
