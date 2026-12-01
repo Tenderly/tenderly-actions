@@ -251,11 +251,6 @@
       "supportsGateway": true
     },
     {
-      "name": "LISK_SEPOLIA",
-      "identifier": "lisk-sepolia",
-      "supportsGateway": true
-    },
-    {
       "name": "MAINNET",
       "identifier": "mainnet",
       "supportsGateway": true
