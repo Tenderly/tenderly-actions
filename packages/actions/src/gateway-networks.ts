@@ -45,7 +45,6 @@ export type GatewayNetwork = Extract<Network,
     Network.LINEA |
     Network.LINEA_SEPOLIA |
     Network.LISK |
-    Network.LISK_SEPOLIA |
     Network.MAINNET |
     Network.MEGAETH |
     Network.MONAD |
