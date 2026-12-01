@@ -51,7 +51,6 @@ export enum Network {
     LENS_SEPOLIA = "lens-sepolia",
     LINEA = "linea",
     LINEA_SEPOLIA = "linea-sepolia",
-    LISK = "lisk-mainnet",
     MAINNET = "mainnet",
     MANTLE = "mantle",
     MANTLE_SEPOLIA = "mantle-sepolia",
