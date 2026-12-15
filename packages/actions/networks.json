@@ -253,12 +253,12 @@
     {
       "name": "MANTLE",
       "identifier": "mantle",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "MANTLE_SEPOLIA",
       "identifier": "mantle-sepolia",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "MEGAETH",
