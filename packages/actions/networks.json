@@ -468,7 +468,7 @@
     {
       "name": "ZKSYNC_SEPOLIA",
       "identifier": "zksync-sepolia",
-      "supportsGateway": true
+      "supportsGateway": false
     }
   ]
 }
