@@ -75,6 +75,5 @@ export type GatewayNetwork = Extract<Network,
     Network.UNICHAIN_SEPOLIA |
     Network.XLAYER |
     Network.XLAYER_TESTNET |
-    Network.ZKSYNC |
-    Network.ZKSYNC_SEPOLIA
+    Network.ZKSYNC
 > 
