@@ -1,6 +1,11 @@
 {
   "networks": [
     {
+      "name": "AF_NEXUS_MAINNET",
+      "identifier": "af-nexus-mainnet",
+      "supportsGateway": true
+    },
+    {
       "name": "AF_NEXUS_TESTNET",
       "identifier": "af-nexus-testnet",
       "supportsGateway": true
@@ -38,7 +43,7 @@
     {
       "name": "ARC_TESTNET",
       "identifier": "arc-testnet",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "AVA",
@@ -68,7 +73,7 @@
     {
       "name": "BERACHAIN_BARTIO",
       "identifier": "berachain-bartio",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "BOB",
@@ -88,12 +93,12 @@
     {
       "name": "BOBA_BINANCE",
       "identifier": "boba-binance",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "BOBA_BINANCE_RIALTO",
       "identifier": "boba-binance-rialto",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "BOBA_ETHEREUM",
@@ -113,12 +118,12 @@
     {
       "name": "BSC",
       "identifier": "bsc",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "BSC_TESTNET",
       "identifier": "bsc-testnet",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "CELO",
@@ -158,7 +163,7 @@
     {
       "name": "FUJI",
       "identifier": "fuji",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "GNOSIS",
@@ -168,7 +173,7 @@
     {
       "name": "GNOSIS_CHAIN",
       "identifier": "gnosis-chain",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "GNOSIS_CHIADO_TESTNET",
@@ -178,7 +183,7 @@
     {
       "name": "GOLD_MAINNET",
       "identifier": "gold-mainnet",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "HOODI",
@@ -253,12 +258,12 @@
     {
       "name": "MANTLE",
       "identifier": "mantle",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "MANTLE_SEPOLIA",
       "identifier": "mantle-sepolia",
-      "supportsGateway": false
+      "supportsGateway": true
     },
     {
       "name": "MEGAETH",

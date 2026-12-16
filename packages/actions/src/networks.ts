@@ -2,6 +2,7 @@
  * Networks supported by Web3 Actions
  */
 export enum Network {
+    AF_NEXUS_MAINNET = "af-nexus-mainnet",
     AF_NEXUS_TESTNET = "af-nexus-testnet",
     ALPEN = "alpen",
     ALPEN_TESTNET = "alpen-testnet",

@@ -4,6 +4,7 @@ import { Network } from './networks';
  * Networks supported by Web3 Gateways
  */
 export type GatewayNetwork = Extract<Network,
+    Network.AF_NEXUS_MAINNET |
     Network.AF_NEXUS_TESTNET |
     Network.ALPEN |
     Network.ALPEN_TESTNET |
@@ -11,18 +12,18 @@ export type GatewayNetwork = Extract<Network,
     Network.ARBITRUM |
     Network.ARBITRUM_SEPOLIA |
     Network.ARC |
+    Network.ARC_TESTNET |
     Network.AVA |
     Network.BASE |
     Network.BASE_SEPOLIA |
     Network.BEPOLIA |
     Network.BERACHAIN |
-    Network.BERACHAIN_BARTIO |
     Network.BOB |
-    Network.BOBA_BINANCE |
-    Network.BOBA_BINANCE_RIALTO |
     Network.BOBA_ETHEREUM |
     Network.BOBA_SEPOLIA |
     Network.BOB_TESTNET |
+    Network.BSC |
+    Network.BSC_TESTNET |
     Network.CELO |
     Network.CELO_SEPOLIA |
     Network.CFX_ESPACE |
@@ -30,9 +31,10 @@ export type GatewayNetwork = Extract<Network,
     Network.FLARE |
     Network.FRAXTAL |
     Network.FRAXTAL_HOODI |
+    Network.FUJI |
     Network.GNOSIS |
+    Network.GNOSIS_CHAIN |
     Network.GNOSIS_CHIADO_TESTNET |
-    Network.GOLD_MAINNET |
     Network.HOODI |
     Network.IMMUTABLE |
     Network.IMMUTABLE_TESTNET |
@@ -45,6 +47,8 @@ export type GatewayNetwork = Extract<Network,
     Network.LINEA |
     Network.LINEA_SEPOLIA |
     Network.MAINNET |
+    Network.MANTLE |
+    Network.MANTLE_SEPOLIA |
     Network.MEGAETH |
     Network.MONAD |
     Network.MONAD_TESTNET |
