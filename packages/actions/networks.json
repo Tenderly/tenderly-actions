@@ -461,19 +461,9 @@
       "supportsGateway": false
     },
     {
-      "name": "ZETACHAIN_TESTNET",
-      "identifier": "zetachain-testnet",
-      "supportsGateway": false
-    },
-    {
       "name": "ZKSYNC",
       "identifier": "zksync",
       "supportsGateway": true
-    },
-    {
-      "name": "ZKSYNC_SEPOLIA",
-      "identifier": "zksync-sepolia",
-      "supportsGateway": false
     }
   ]
 }

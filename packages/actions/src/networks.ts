@@ -94,7 +94,5 @@ export enum Network {
     XLAYER = "xlayer",
     XLAYER_TESTNET = "xlayer-testnet",
     ZETACHAIN = "zetachain",
-    ZETACHAIN_TESTNET = "zetachain-testnet",
-    ZKSYNC = "zksync",
-    ZKSYNC_SEPOLIA = "zksync-sepolia"
+    ZKSYNC = "zksync"
 } 
