@@ -71,11 +71,6 @@
       "supportsGateway": true
     },
     {
-      "name": "BOB",
-      "identifier": "bob-mainnet",
-      "supportsGateway": false
-    },
-    {
       "name": "BOBA_ETHEREUM",
       "identifier": "boba-ethereum",
       "supportsGateway": true
@@ -84,11 +79,6 @@
       "name": "BOBA_SEPOLIA",
       "identifier": "boba-sepolia",
       "supportsGateway": true
-    },
-    {
-      "name": "BOB_TESTNET",
-      "identifier": "bob-testnet",
-      "supportsGateway": false
     },
     {
       "name": "BSC",
@@ -261,11 +251,6 @@
       "supportsGateway": true
     },
     {
-      "name": "OMEGA_13",
-      "identifier": "omega-13",
-      "supportsGateway": false
-    },
-    {
       "name": "OPTIMISTIC",
       "identifier": "optimistic",
       "supportsGateway": true
@@ -369,11 +354,6 @@
       "name": "SONIC_TESTNET",
       "identifier": "sonic-testnet",
       "supportsGateway": true
-    },
-    {
-      "name": "STABLE_TESTNET",
-      "identifier": "stable-testnet",
-      "supportsGateway": false
     },
     {
       "name": "TAC",
