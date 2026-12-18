@@ -18,10 +18,8 @@ export type GatewayNetwork = Extract<Network,
     Network.BASE_SEPOLIA |
     Network.BEPOLIA |
     Network.BERACHAIN |
-    Network.BOB |
     Network.BOBA_ETHEREUM |
     Network.BOBA_SEPOLIA |
-    Network.BOB_TESTNET |
     Network.BSC |
     Network.BSC_TESTNET |
     Network.CELO |
@@ -54,7 +52,6 @@ export type GatewayNetwork = Extract<Network,
     Network.MONAD_TESTNET |
     Network.MORPH |
     Network.MORPH_HOODI |
-    Network.OMEGA_13 |
     Network.OPTIMISTIC |
     Network.OPTIMISTIC_SEPOLIA |
     Network.PLASMA |
@@ -70,7 +67,6 @@ export type GatewayNetwork = Extract<Network,
     Network.SONEIUM_MINATO |
     Network.SONIC |
     Network.SONIC_TESTNET |
-    Network.STABLE_TESTNET |
     Network.TAIKO |
     Network.TAIKO_HOODI |
     Network.TEMPO |
