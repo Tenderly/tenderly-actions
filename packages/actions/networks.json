@@ -71,33 +71,8 @@
       "supportsGateway": true
     },
     {
-      "name": "BERACHAIN_BARTIO",
-      "identifier": "berachain-bartio",
-      "supportsGateway": false
-    },
-    {
       "name": "BOB",
       "identifier": "bob-mainnet",
-      "supportsGateway": true
-    },
-    {
-      "name": "BOBA_AVALANCHE",
-      "identifier": "boba-avalanche",
-      "supportsGateway": false
-    },
-    {
-      "name": "BOBA_AVALANCHE_FUJI",
-      "identifier": "boba-avalanche-fuji",
-      "supportsGateway": false
-    },
-    {
-      "name": "BOBA_BINANCE",
-      "identifier": "boba-binance",
-      "supportsGateway": false
-    },
-    {
-      "name": "BOBA_BINANCE_RIALTO",
-      "identifier": "boba-binance-rialto",
       "supportsGateway": false
     },
     {
@@ -113,7 +88,7 @@
     {
       "name": "BOB_TESTNET",
       "identifier": "bob-testnet",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "BSC",
@@ -179,11 +154,6 @@
       "name": "GNOSIS_CHIADO_TESTNET",
       "identifier": "gnosis-chiado-testnet",
       "supportsGateway": true
-    },
-    {
-      "name": "GOLD_MAINNET",
-      "identifier": "gold-mainnet",
-      "supportsGateway": false
     },
     {
       "name": "HOODI",
@@ -293,7 +263,7 @@
     {
       "name": "OMEGA_13",
       "identifier": "omega-13",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "OPTIMISTIC",
@@ -403,7 +373,7 @@
     {
       "name": "STABLE_TESTNET",
       "identifier": "stable-testnet",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "TAC",
