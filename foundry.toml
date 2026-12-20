@@ -1,0 +1,7 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+[rpc_endpoints]
+katana = "https://virtual.katana.eu.rpc.tenderly.co/mayrisa/project/187e21-b5376c"
