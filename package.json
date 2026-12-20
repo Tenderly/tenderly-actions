@@ -1,0 +1,17 @@
+{
+  "name": "tenderly-actions-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Workspace root for Tenderly Web3 Actions packages and VNet-connected contract tooling.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:katana": "hardhat run scripts/deploy.ts --network tenderly_katana",
+    "verify:katana": "hardhat run scripts/check-vnet.ts --network tenderly_katana"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "typescript": "^5.9.0"
+  }
+}

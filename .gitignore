@@ -43,3 +43,8 @@ yarn-error.log*
 # IDEs
 .vscode
 .idea
+
+# hardhat
+artifacts
+cache
+types
