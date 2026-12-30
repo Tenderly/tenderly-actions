@@ -83,6 +83,5 @@ export enum Network {
     UNICHAIN_SEPOLIA = "unichain-sepolia",
     XLAYER = "xlayer",
     XLAYER_TESTNET = "xlayer-testnet",
-    ZETACHAIN = "zetachain",
     ZKSYNC = "zksync"
 } 
