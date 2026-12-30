@@ -406,11 +406,6 @@
       "supportsGateway": true
     },
     {
-      "name": "ZETACHAIN",
-      "identifier": "zetachain",
-      "supportsGateway": false
-    },
-    {
       "name": "ZKSYNC",
       "identifier": "zksync",
       "supportsGateway": true
