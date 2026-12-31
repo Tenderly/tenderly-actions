@@ -61,11 +61,6 @@
       "supportsGateway": true
     },
     {
-      "name": "BEPOLIA",
-      "identifier": "bepolia",
-      "supportsGateway": false
-    },
-    {
       "name": "BERACHAIN",
       "identifier": "berachain",
       "supportsGateway": true
@@ -404,11 +399,6 @@
       "name": "XLAYER_TESTNET",
       "identifier": "xlayer-testnet",
       "supportsGateway": true
-    },
-    {
-      "name": "ZKSYNC",
-      "identifier": "zksync",
-      "supportsGateway": false
     }
   ]
 }
