@@ -63,7 +63,7 @@
     {
       "name": "BEPOLIA",
       "identifier": "bepolia",
-      "supportsGateway": true
+      "supportsGateway": false
     },
     {
       "name": "BERACHAIN",
@@ -408,7 +408,7 @@
     {
       "name": "ZKSYNC",
       "identifier": "zksync",
-      "supportsGateway": true
+      "supportsGateway": false
     }
   ]
 }

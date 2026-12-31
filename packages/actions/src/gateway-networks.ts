@@ -16,7 +16,6 @@ export type GatewayNetwork = Extract<Network,
     Network.AVA |
     Network.BASE |
     Network.BASE_SEPOLIA |
-    Network.BEPOLIA |
     Network.BERACHAIN |
     Network.BOBA_ETHEREUM |
     Network.BOBA_SEPOLIA |
@@ -74,6 +73,5 @@ export type GatewayNetwork = Extract<Network,
     Network.UNICHAIN |
     Network.UNICHAIN_SEPOLIA |
     Network.XLAYER |
-    Network.XLAYER_TESTNET |
-    Network.ZKSYNC
+    Network.XLAYER_TESTNET
 > 
