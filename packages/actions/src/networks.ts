@@ -14,7 +14,6 @@ export enum Network {
     AVA = "ava",
     BASE = "base",
     BASE_SEPOLIA = "base-sepolia",
-    BEPOLIA = "bepolia",
     BERACHAIN = "berachain",
     BOBA_ETHEREUM = "boba-ethereum",
     BOBA_SEPOLIA = "boba-sepolia",
@@ -82,6 +81,5 @@ export enum Network {
     UNICHAIN = "unichain",
     UNICHAIN_SEPOLIA = "unichain-sepolia",
     XLAYER = "xlayer",
-    XLAYER_TESTNET = "xlayer-testnet",
-    ZKSYNC = "zksync"
+    XLAYER_TESTNET = "xlayer-testnet"
 } 
